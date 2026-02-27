@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* common css end */
+/* navbar start */
+
+
+nav{
+ text-align: center;
+ background-color: white;
+ padding: 18px 0;
+ border-bottom: 1px solid#aaa;
+}
+nav ul li {
+    display: inline-block;
+    padding: 0 10px;
+}
+
+nav ul li a{
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+    transition: 300ms;
+}
+
+nav ul li:hover >a{
+    color: #ef4a23;
+}
+
+ nav ul li .submanu{
+    position: absolute;
+    border: 1px solid#aaa;
+    border-top: 4px solid#ef4a23;
+    margin-top: 50px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.45s;
+}
+nav ul li:hover > .submanu{
+    opacity: 1;
+    visibility: visible;
+    margin-top: 20px;
+}
+
+nav ul li .submanu li{
+    display: block;
+    background: white;
+    width:200px;
+    text-align: left;
+    border-bottom: 1px solid rgb(244, 13, 36);
+    transition: 300ms;
+
+}
+nav ul li .submanu li:hover{
+    padding-left: 30px;
+}
+nav ul li .submanu li a{
+    display: block;
+    padding:10px 0;
+}
+nav ul li .submanu li .submanu{
+    top: 0;
+    left: 100%;
+}
